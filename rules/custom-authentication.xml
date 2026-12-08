@@ -1,0 +1,8 @@
+<!-- Portfolio example: replace monitored-user with the authorized lab account. -->
+<group name="companylab,windows,authentication,">
+  <rule id="100100" level="8">
+    <if_sid>60122</if_sid>
+    <field name="win.eventdata.targetUserName">^monitored-user$</field>
+    <description>CompanyLab: Failed authentication targeting monitored domain account.</description>
+  </rule>
+</group>
