@@ -54,7 +54,6 @@ Domain: `companylab.test`; subnet: `10.10.10.0/24`; gateway: `10.10.10.2`. These
 - [Troubleshooting and recovery runbook](docs/recovery.md)
 - [Custom rule example](rules/custom-authentication.xml)
 - [Evidence index](evidence/README.md)
-- [Resume and interview notes](docs/resume.md)
 
 ## Scope and limitations
 
